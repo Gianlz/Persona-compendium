@@ -1,0 +1,70 @@
+[
+    {
+        "id": 1765312228784,
+        "name": "Teste",
+        "arcana": "Justice",
+        "level": 81,
+        "description": "akmsdsaldas",
+        "image": null,
+        "strength": 0,
+        "magic": 0,
+        "endurance": 0,
+        "agility": 0,
+        "luck": 0,
+        "weak": [],
+        "resists": [],
+        "reflects": [],
+        "absorbs": [],
+        "nullifies": [],
+        "created_at": "2025-12-09 20:30:28"
+    },
+    {
+        "id": 1765312421381,
+        "name": "jkbi",
+        "arcana": "Hermit",
+        "level": 56,
+        "description": "jhvu",
+        "image": null,
+        "strength": 1,
+        "magic": 1,
+        "endurance": 1,
+        "agility": 1,
+        "luck": 1,
+        "weak": [
+            "Fire",
+            "Dark"
+        ],
+        "resists": [
+            "Wind",
+            "Electric"
+        ],
+        "reflects": [],
+        "absorbs": [],
+        "nullifies": [],
+        "created_at": "2025-12-09 20:33:41"
+    },
+    {
+        "id": 1765312447472,
+        "name": "Teste",
+        "arcana": "Fool",
+        "level": 99,
+        "description": "asdasds",
+        "image": null,
+        "strength": 1,
+        "magic": 1,
+        "endurance": 1,
+        "agility": 1,
+        "luck": 1,
+        "weak": [
+            "Light"
+        ],
+        "resists": [
+            "Ice",
+            "Dark"
+        ],
+        "reflects": [],
+        "absorbs": [],
+        "nullifies": [],
+        "created_at": "2025-12-09 20:34:07"
+    }
+]
